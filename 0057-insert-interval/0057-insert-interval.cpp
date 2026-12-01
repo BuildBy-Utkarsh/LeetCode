@@ -30,8 +30,7 @@ public:
         return res;
     }
 
-    vector<vector<int>> insert(vector<vector<int>>& intervals,
-                               vector<int>& newInterval) {
+    vector<vector<int>> insert(vector<vector<int>>& intervals,vector<int>& newInterval) {
 
         intervals.push_back(newInterval);
 
