@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0268-missing-number) |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Recursion
@@ -395,4 +398,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0986-interval-list-intersections) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
