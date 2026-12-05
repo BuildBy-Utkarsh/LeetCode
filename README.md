@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0443-string-compression) |
+| [0541-reverse-string-ii](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0876-middle-of-the-linked-list) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0443-string-compression) |
+| [0541-reverse-string-ii](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/Utkarsh-Pratap-Singh633/LeetCode/tree/master/0692-top-k-frequent-words) |
